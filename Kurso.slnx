@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Kurso/Kurso.vcxproj" Id="56b8ce44-30a1-48cc-a782-de73c6c12cda" />
+</Solution>
